@@ -36,9 +36,14 @@ Commiting to master triggers a UAT build on the [TWO build pipeline](https://git
 This IG is built using the [Te Whaturora IG builder ](https://github.com/tewhatuora/fhir-ig-builder)
 You will need an api key which is issued by the integration team
 Then you can initiate the build with a curl command
-
+For UAT
 `curl --location 'https://fhir-ig-builder.api-uat.digital.health.nz/v1/build' --header 'x-api-key: My API Key' --header 'Content-Type: application/json' --data '{"igSourceGitUrl":"https://github.com/tewhatuora/bsa.git", "gitBranch":"master", "publishToRegistry": false}'`~
 
+For Prod
+curl --location 'https://fhir-ig-builder.api.digital.health.nz/v1/build' --header 'x-api-key:  My API Key'  --header 'Content-Type: application/json'  --data '{"igSourceGitUrl":"https://github.com/tewhatuora/bsa.git", "gitBranch":"master", "publishToRegistry": false}'
+
+
+API Keys are in secrets manager  in the BSA AWS account : https://ap-southeast-2.console.aws.amazon.com/secretsmanager/secret?name=Pat&region=ap-southeast-2
 
 ### OpenAPI
 The openaPI spec was generated using the  https://github.com/tewhatuora/fhir-openapi-converter, run locally with the command
