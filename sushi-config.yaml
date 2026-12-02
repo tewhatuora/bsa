@@ -60,8 +60,8 @@ menu:
 
   Support:
     FHIR Spec: new-tab http://hl7.org/fhir/R4/index.html
-    Download IG: full-ig.zip
-    Artifacts (Json): definitions.json.zip
+    Download IG: ../full-ig.zip
+    Artifacts (Json): ../definitions.json.zip
     Artifacts (Xml): definitions.xml.zip
     View OpenAPI: new-tab https://fhir-ig-uat.digital.health.nz/openapi/index.html?urls.primaryName=Breast+Screening+Aotearoa+API
    
